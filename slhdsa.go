@@ -30,7 +30,7 @@ var (
 )
 
 // slhdsaParamsToOID maps SLH-DSA parameter sets to their OIDs
-var slhdsaParamsToOID = map[*slhdsa.Params]asn1.ObjectIdentifier{
+var slhdsaParamsToOID = map[slhdsa.Params]asn1.ObjectIdentifier{
 	slhdsa.SHA2_128s:  oidSLHDSA_SHA2_128s,
 	slhdsa.SHA2_128f:  oidSLHDSA_SHA2_128f,
 	slhdsa.SHA2_192s:  oidSLHDSA_SHA2_192s,
@@ -46,7 +46,7 @@ var slhdsaParamsToOID = map[*slhdsa.Params]asn1.ObjectIdentifier{
 }
 
 // slhdsaOIDToParams maps OIDs to SLH-DSA parameter sets
-var slhdsaOIDToParams = map[string]*slhdsa.Params{
+var slhdsaOIDToParams = map[string]slhdsa.Params{
 	oidSLHDSA_SHA2_128s.String():  slhdsa.SHA2_128s,
 	oidSLHDSA_SHA2_128f.String():  slhdsa.SHA2_128f,
 	oidSLHDSA_SHA2_192s.String():  slhdsa.SHA2_192s,

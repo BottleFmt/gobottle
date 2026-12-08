@@ -4,6 +4,8 @@ github.com/KarpelesLab/mldsa v0.2.0 h1:rOTLCBZmLLW7/IpUJ+Z/qslMQm/4s0zXPLA21a+V6
 github.com/KarpelesLab/mldsa v0.2.0/go.mod h1:x1T4Gyd86wpLwnk1LafWJCqD3EwvhZKXK+0QfHgqZBk=
 github.com/KarpelesLab/slhdsa v0.1.0 h1:5qAT+oWF5ENEXQA6qrgpHNwwt1GXPwjKSjplFSqcEp0=
 github.com/KarpelesLab/slhdsa v0.1.0/go.mod h1:VpvPoyXGXABOX0ahkrS260BZrVZWIt5pD9g5waVWsWw=
+github.com/KarpelesLab/slhdsa v0.2.0 h1:w7POQyO6vlAs3oCC+lpNdFFHMs5z524bnkNYoyZlB/w=
+github.com/KarpelesLab/slhdsa v0.2.0/go.mod h1:VpvPoyXGXABOX0ahkrS260BZrVZWIt5pD9g5waVWsWw=
 github.com/fxamacker/cbor/v2 v2.9.1 h1:2rWm8B193Ll4VdjsJY28jxs70IdDsHRWgQYAI80+rMQ=
 github.com/fxamacker/cbor/v2 v2.9.1/go.mod h1:vM4b+DJCtHn+zz7h3FFp/hDAI9WNWCsZj23V5ytsSxQ=
 github.com/x448/float16 v0.8.4 h1:qLwI1I70+NjRFUR3zs1JPUCgaCXSh3SW62uAKT1mSBM=

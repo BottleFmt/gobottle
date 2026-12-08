@@ -162,7 +162,7 @@ func TestSLHDSA_PrivateKeyMarshalUnmarshal(t *testing.T) {
 }
 
 func TestSLHDSA_AllParamsPKIX(t *testing.T) {
-	params := []*slhdsa.Params{
+	params := []slhdsa.Params{
 		slhdsa.SHA2_128s, slhdsa.SHA2_128f,
 		slhdsa.SHA2_192s, slhdsa.SHA2_192f,
 		slhdsa.SHA2_256s, slhdsa.SHA2_256f,
